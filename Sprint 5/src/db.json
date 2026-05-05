@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Example Task",
+      "description": "Test JSON server",
+      "dueDate": "2026-05-01",
+      "completed": false
+    },
+    {
+      "id": "Kq_BjI7n4zg",
+      "title": "rewrwrw",
+      "description": "werewrew",
+      "dueDate": "2026-05-09",
+      "completed": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

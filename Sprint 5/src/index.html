@@ -1,0 +1,94 @@
+<!-- Task Manager Application - Sprint 3 -->
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Task Manager Application</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Task manager</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- TASK LIST CONTAINER -->
+    <section aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">Tasks</h2>
+      
+      
+      
+      
+      
+      
+      <!-- <ul id="tasks"></ul> -->
+      <!-- Changed to work with Vue -->
+
+      <div id="app">
+        <ul>
+          <task-item
+            v-for="task in tasks"
+            :key="task.id"
+            :task="task"
+            @refresh="loadTasks"
+          ></task-item>
+        </ul>
+      </div>
+
+
+
+
+
+
+
+    </section>
+
+    <!-- FORM + CONTROLS -->
+    <aside aria-labelledby="add-task-heading">
+      <h2 id="add-task-heading">Add a task</h2>
+
+      <!-- TASK FORM -->
+      <form id="taskForm" novalidate>
+        <div class="field">
+          <label for="title">Title</label>
+          <input id="title" name="title" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="description">Description</label>
+          <textarea id="description"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="due">Due date</label>
+          <input id="due" type="date" />
+        </div>
+
+        <div class="field">
+          <label for="completed">Completed?</label>
+          <input id="completed" type="checkbox" />
+        </div>
+
+        <button type="submit">Add task</button>
+      </form>
+
+      <!-- RESET STORAGE BUTTON -->
+      <button id="resetBtn" type="button">Reset Data</button>
+
+    </aside>
+  </main>
+
+  <!-- <script type="module" src="./assets/js/main.js"></script>
+  <script type="module"></script> -->
+
+  <!-- adding vue -->
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+
+</html>

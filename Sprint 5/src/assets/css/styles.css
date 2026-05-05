@@ -1,0 +1,102 @@
+/* Basic page setup */
+body {
+  font-family: system-ui, Arial, sans-serif;
+  margin: 0;
+  padding: 1rem;
+  background: #f6f6f6;
+  color: #222;
+}
+
+/* Main container for everything */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Section where tasks appear */
+#tasks {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+}
+
+/* Individual task items */
+.task {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+  list-style: none;
+}
+
+.task:last-child {
+  border-bottom: none;
+}
+
+.task-title {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.task-desc {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.task-meta {
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Form container */
+form {
+  max-width: 600px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  border-radius: 6px;
+  margin: 0 auto;
+}
+
+form .field {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+input[type="date"],
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-inline: 0.1rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+  display: block;
+}
+
+input[type="date"] {
+  width: 33%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type="button"] {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+}
